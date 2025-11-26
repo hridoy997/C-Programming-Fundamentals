@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    double x, sum = 0.0;
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++) {
+        scanf("%lf", &x);
+        sum += x;
+    }
+
+    printf("%.2lf", sum / n);
+
+    return 0;
+}
